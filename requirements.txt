@@ -7,4 +7,5 @@ beautifulsoup4>=4.12.3
 lxml==4.9.3
 isodate==0.6.1
 html5lib==1.1
-extruct>=0.17.0 
+extruct>=0.17.0
+w3lib==2.1.2 
